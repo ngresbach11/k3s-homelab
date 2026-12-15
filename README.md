@@ -1,5 +1,10 @@
 # k3s-homelab
 
+## Edit for archiving
+As of now I'm going to go ahead and archive this project. I honestly haven't been using these services in a while, and it is time to move on. I learned a lot from this project, and I'm glad I did it.
+
+## Old intro below
+
 Greetings! My name is Nate. Over the past few years, I've been running a homelab to explore new technologies and methodologies, and provide myself an enviornment to play around in that can allow me to learn effectively. My homelab has gone through several iterations- what started as a simple old gaming computer running a NAS and a few VMs became a multi-node ESXi cluster which eventually became proxmox, and now I am exploring a new setup to expand what I currently have running in my homelab.
 
 One of my goals currently is to gain a deeper understanding of kubernetes, and I figured the best way to do this would be to gain some more hands on experience outside of my professional enviornments I'm exposed to at work. I also figured that by hosting this repo publically, it would provide another resource for others to learn from, and a way for me to be able to document things I have done and learned along the way.
